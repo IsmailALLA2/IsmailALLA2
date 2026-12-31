@@ -4,6 +4,8 @@
 
 <a href="https://github.com/IsmailALLA2/bigpeek"><img src="bigpeek.svg" alt="bigpeek, in Rust: opens text files that are too big for your editor, finds every error, shows only those lines and watches new ones arrive." width="100%"></a>
 
+<a href="https://github.com/IsmailALLA2/holdmykeys"><img src="holdmykeys.svg" alt="holdmykeys: your AI uses your API keys and never sees them. It asks, you approve, the vault adds the key, and the answer comes back without it." width="100%"></a>
+
 <a href="https://ismailalla2.github.io/portfolio/"><img src="tools.svg" alt="I work with Flutter, Java, Spring Boot, React, Angular, TypeScript, Node.js, Kotlin, PostgreSQL, MongoDB, MySQL, Docker and Rust." width="100%"></a>
 
 <p>
